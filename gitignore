@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+venv/
+env/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Data files (add your CSV if it's large)
+# sales_dataset.csv
+
+# Output plots (optional - remove if you want to commit them)
+*.png
+*.jpg
+*.jpeg
+
+# Model files
+*.pkl
+*.pickle
+*.joblib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
